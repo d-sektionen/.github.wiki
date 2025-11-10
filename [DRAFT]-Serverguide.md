@@ -2,6 +2,7 @@ WebbUs serverguide --- Hur använder man server för webbprojekt?
 
 ## Versionshistorik
 | Datum | Version | Namn | Kommentar |
+|-------|---------|------|-----------|
 | 2024-06-23 | 1.0 | William Minidis, Andreas Blomqvist, Olle Mineur | Första versionen. Lagt in basic om Docker, Portainer och att driftsätta. |
 | 2024-09-30 | 1.1 | William Minidis | Uppdaterade förutsättningar kapitlet. |
 | 2025-11-10 | 1.2 | Malte Klüft | Flyttade informationen till nya wikit. Fixade en del formatering och uppdaterade information om verktyg. |

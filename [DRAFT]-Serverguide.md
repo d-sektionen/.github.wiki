@@ -1,4 +1,4 @@
-WebbUs serverguide --- Hur använder man server för webbprojekt?
+WebbUs serverguide — Hur använder man server för webbprojekt?
 
 ## Versionshistorik
 | Datum | Version | Namn | Kommentar |
@@ -8,7 +8,7 @@ WebbUs serverguide --- Hur använder man server för webbprojekt?
 | 2025-11-10 | 1.2 | Malte Klüft | Flyttade informationen till nya wikit. Fixade en del formatering och uppdaterade information om verktyg. |
 
 ## Bakgrundsinfo
-Det här dokumentet är en guide till hur man använder D-sektionens server för att sätta upp och hantera ett utskotts webbtjänster. Servern kör [Docker](https://www.docker.com/) och [Portainer](https://www.portainer.io/) för att underlätta driftsättning samt för att underhålla dem. Eftersom du inte är ensam på servern är det viktigt att respektera de andra utskotten---följande riktlinje är bra att förhålla sig till: Om du ser något som ser konstigt ut eller som du tror du inte bör se, skriv till oss.
+Det här dokumentet är en guide till hur man använder D-sektionens server för att sätta upp och hantera ett utskotts webbtjänster. Servern kör [Docker](https://www.docker.com/) och [Portainer](https://www.portainer.io/) för att underlätta driftsättning samt för att underhålla dem. Eftersom du inte är ensam på servern är det viktigt att respektera de andra utskotten—följande riktlinje är bra att förhålla sig till: Om du ser något som ser konstigt ut eller som du tror du inte bör se, skriv till oss.
 
 ## Förutsättningar
 Alla utskott har varsin Linux-användare som de kan använda på servern. Med detta konto kan man etablera en ssh tunnel för att komma åt Portainer där man får ett personligt konto som är med i de utskott man tillhör. Med hjälp av denna grupp så begränsas vilka tjänster man har tillgång till i Portainer-gränssnittet. 

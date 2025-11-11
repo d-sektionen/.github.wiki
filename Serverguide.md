@@ -58,6 +58,54 @@ docker push registry.d-sektionen.se/<projektets-namn>:<tagg>
 ```
 Ofta kan du använda tabb-knappen i terminalen för att automatiskt hitta rätt namn och tagg.
 ## Portainer
+Portainer är ett webbaserat användargränssnitt för att underhålla flera Docker Compose-projekt samtidigt.
+
 ### Åtkomst till Portainer-gränssnittet
+För att komma åt Portainer behöver du sätta upp en SSH-tunnel till D-Sektionens server på lysator, varje utskott har en egen användare på servern. SSH-tunneln öppnar upp tillgång till Portainers gränssnitt på [http://127.0.0.1:9000](http://127.0.0.1:9000).
+```sh
+ssh -L 9000:127.0.0.1:9000 -N -f <utskott>@ssh.new.d-sektionen.se
+```
+Ifall ett annat program på din dator använder port 9000 kan det bli en port-konflikt; i det fallet bör du avsluta det andra programmet eller byta till en annan port, t.ex `3000:127.0.0.1:9000`. Ändrar du porten till SSH-tunneln måste du även öppna webbgränssnittet med den nya porten.
+
+Dina inloggningsuppgifter till Portainer-gränssnittet skapas av sektionens webmaster och används endast till att logga in i Portainer.
+
+<img alt="Portainers inloggningssida" src="https://github.com/user-attachments/assets/5a351920-9b11-45ce-877b-91a81e48fd5a" width="500" height="auto">
+
+_Portainers inloggningssida_
+
 ### Gränssnittets innehåll
+Efter inloggning till Portainer-gränssnittet presenteras du med ett fåtal miljöer att välja mellan. I de flesta fall kommer endast miljön "D-Sektionen utskott" finnas tillgänglig. Varje miljö är en separat instans av Docker-motorn.
+
+<img width="600" height="auto" alt="Portainers hemskärm" src="https://github.com/user-attachments/assets/a1de288a-1a59-496a-84cc-7018f940375c" />
+
+_Portainers hemskärm_
+
+Väljer du en av miljöerna får du tillgång till ett antal alternativ i sidomenyn till vänster:
+- **App Templates:** Färdiggjorda mallar för vissa vanliga tjänster. Om du hittar det du behöver där så slipper du bygga själv, men utbudet är ganska begränsat.
+- **Stacks:** I princip Docker compose. Alltså ett sätt att lättare definiera hur en container bör köras. Mer info om hur en compose-fil skapas finns [här](https://docs.docker.com/compose/gettingstarted/).
+Containers - En lista över vilka Docker-containrar som körs. Du bör endast se containrar relaterade till ditt utskott.
+- **Images:** En lista av Docker-bilder som finns lagrade på servern (OBS: inte på registret). Det är troligen en sida du inte kommer spendera mycket tid på.
+- **Networks:** En lista över alla Docker-nätverk som finns definierade på servern. Här kan du skapa, ändra och ta bort nätverk som dina tjänster använder sig av. Om du använder dig av funktionen stacks finns det troligen några som skapats i och med den.
+- **Volumes:** En lista över olika volymer (lagring) som ditt utskotts tjänster använder.
+
 ### Driftsättning av nya tjänster
+Det är starkt rekommenderat att skapa en Stack för din tjänst. Det görs under stacks i vänsterspalten. Där kan du ge den ett namn, manuellt lägga in compose-filen eller hämta den från en extern tjänst. Som tidigare nämnt är det rekommenderat att ladda upp en .env fil med alla hemligheter, och det kan göras här. Miljövariablerna i .env kan användas i compose-filen med hjälp av stack.env. Glöm inte att sätta “Access control” till ditt utskott.
+
+OBS: Om du använder vårt register är det viktigt att du använder `registry.d-sektionen.se/<image-namn>:<tagg>` som image-direktiv i compose-filen. För DockerHub behövs ingen prefix.
+
+_Tips: Använd namn som är informativa då dessa kommer läggas till i början av namnen på alla containrar som skapas av stacken._
+
+När allting är konfigurerat så är det bara klicka “Deploy the stack” som kommer att skapa alla containrar utifrån compose-filen. Efter att stacken deployats blir du vidareskickad till en ny sida där du kan konfigurera din stack.
+
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/f8996bce-e652-494f-914a-f2b9750bcec6" />
+
+_Konfigurationssidan för en stack_
+
+Under containers kan du se alla containers som skapats av stacken. Om du klickar på en av dem kommer du skickas vidare till en sida som innehåller ytterligare information om containern som körs just nu. Större delen av innehållet i denna sida går inte att redigera eftersom containers riskeras att tas bort och återskapas.
+
+Om något har gått fel kan det vara användbart att läsa containerns loggar genom att klicka på "Logs"-knappen. På samma ställe finns det även andra intressanta funktioner, som till exempel "Console" och "Inspect".
+
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/63c0c25f-214a-445e-b41d-50dbeb6b1ad8" />
+
+_En containers informationssida._
+

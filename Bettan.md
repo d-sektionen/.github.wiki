@@ -3,7 +3,9 @@
 _Bettans bild på medlems-sidorna._
 
 Bettan är ett av D-sektionens sektionsrum. Rummet hette ursprungligen Nettan men bytte namn efter
-att Netlight slutade sponsra sektionsrummet.
+att Netlight slutade sponsra sektionsrummet. Bettan ligger mitt emot Baljan, längst in i hörnet.
+
+[Hitta till Bettan](https://maps.app.goo.gl/onLiRDFHxmrsCjGA9)
 
 ## Låset
 

@@ -1,0 +1,61 @@
+# Vibe coded github workflow, beware of clanker code. Hide your kids.
+
+name: Format Markdown
+
+on:
+    push:
+        branches: [main] # Adjust to your default branch if needed
+        paths:
+            - "**/*.md" # Only trigger on Markdown file changes
+
+jobs:
+    format:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v4
+              with:
+                  token: ${{ secrets.GITHUB_TOKEN }}
+                  fetch-depth: 0 # Fetch full history for git diff
+
+            - name: Setup Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: "20" # Use a recent LTS version
+                  cache: "npm"
+
+            - name: Install dependencies
+              run: |
+                  # Install Prettier globally or locally; here we use a temp package
+                  npm init -y
+                  npm install --save-dev prettier@^3.0.0
+
+            - name: Format changed Markdown files
+              run: |
+                  # Find changed .md files between the last commit and the push
+                  CHANGED_FILES=$(git diff --name-only --cached HEAD || git diff --name-only HEAD~1 HEAD || echo "")
+                  MD_FILES=$(echo "$CHANGED_FILES" | grep '\.md$')
+
+                  if [ -z "$MD_FILES" ]; then
+                    echo "No Markdown files changed. Skipping."
+                    exit 0
+                  fi
+
+                  echo "Formatting: $MD_FILES"
+                  npx prettier --write $MD_FILES
+
+            - name: Commit formatting changes (if any)
+              run: |
+                  git config --local user.email "action@github.com"
+                  git config --local user.name "GitHub Action"
+
+                  # Check if there are changes
+                  if git diff --staged --quiet; then
+                    echo "No formatting changes needed."
+                  else
+                    git add .
+                    git commit -m "chore: format Markdown files with Prettier [skip ci]"
+                    git push
+                    echo "Changes committed and pushed."
+                  fi
+              if: success()

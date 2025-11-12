@@ -1,7 +1,7 @@
 ### D-sektionens GitHub-wiki
 
 - [[Hem|Home]]
-- [[Sektionsrummen]]  
+- Sektionsrummen
   - [[Sektionsrummet i HusETT]]  
   - [[Bettan]]
 - [[Serverguiden]]

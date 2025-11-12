@@ -2,8 +2,10 @@
 
 _Bettans bild på medlems-sidorna._
 
-Bettan är ett av D-sektionens sektionsrum. Rummet hette ursprungligen Nettan men bytte namn efter att Netlight slutade sponsra sektionsrummet.
+Bettan är ett av D-sektionens sektionsrum. Rummet hette ursprungligen Nettan men bytte namn efter
+att Netlight slutade sponsra sektionsrummet.
 
 ## Låset
 
-I nuläget använder Bettan samma låssystem som Sektionsrummet i HusETT. Mer information om låssystemet hittar du i [[Sektionsrummet i HusETTs wiki-sida|Sektionsrummet i HusETT]].
+I nuläget använder Bettan samma låssystem som Sektionsrummet i HusETT. Mer information om
+låssystemet hittar du i [[Sektionsrummet i HusETTs wiki-sida|Sektionsrummet i HusETT]].

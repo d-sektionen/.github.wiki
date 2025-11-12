@@ -1,4 +1,4 @@
-*WebbUs serverguide — Hur använder man server för webbprojekt?*
+*WebbUs serverguide—Hur använder man server för webbprojekt?*
 
 ## Versionshistorik
 | Datum | Version | Namn | Kommentar |
@@ -82,8 +82,8 @@ _Portainers hemskärm_
 
 Väljer du en av miljöerna får du tillgång till ett antal alternativ i sidomenyn till vänster:
 - **App Templates:** Färdiggjorda mallar för vissa vanliga tjänster. Om du hittar det du behöver där så slipper du bygga själv, men utbudet är ganska begränsat.
-- **Stacks:** I princip Docker compose. Alltså ett sätt att lättare definiera hur en container bör köras. Mer info om hur en compose-fil skapas finns [här](https://docs.docker.com/compose/gettingstarted/).
-Containers - En lista över vilka Docker-containrar som körs. Du bör endast se containrar relaterade till ditt utskott.
+- **Stacks:** I princip Docker Compose—alltså ett sätt att lättare definiera hur en container bör köras. [Läs mer om Docker Compose](https://docs.docker.com/compose/gettingstarted/).
+- **Containers:** En lista över vilka Docker-containrar som körs. Du bör endast se containrar relaterade till ditt utskott.
 - **Images:** En lista av Docker-bilder som finns lagrade på servern (OBS: inte på registret). Det är troligen en sida du inte kommer spendera mycket tid på.
 - **Networks:** En lista över alla Docker-nätverk som finns definierade på servern. Här kan du skapa, ändra och ta bort nätverk som dina tjänster använder sig av. Om du använder dig av funktionen stacks finns det troligen några som skapats i och med den.
 - **Volumes:** En lista över olika volymer (lagring) som ditt utskotts tjänster använder.

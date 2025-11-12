@@ -4,7 +4,7 @@ name: Format Markdown
 
 on:
     push:
-        branches: [main] # Adjust to your default branch if needed
+        branches: [master] # Adjust to your default branch if needed
         paths:
             - "**/*.md" # Only trigger on Markdown file changes
 

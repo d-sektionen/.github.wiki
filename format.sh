@@ -1,1 +1,1 @@
-npx prettier . --write --prose-wrap always
+npx prettier . --write

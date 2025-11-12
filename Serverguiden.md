@@ -18,7 +18,7 @@ När man skapar tjänster med Docker och Portainer så vill man säkert spara fi
 Det förutsätts slutligen att man exponerar sin webbtjänst över en port på ipn `0.0.0.0` som vi sedan pekar Nginx webbservern mot. Vilken port du ska använda får du av WebbU. Man kan få sina static/media filer mappade direct till Nginx men inte mer än så.
 
 ## Skapa webbtjänst
-Här beskrivs hur man skapar en webbtjänst på d-sektionens server. Det antas att alla förutsättningar möts som beskrivs i [2. Förutsättningar](#2. Förutsättningar). 
+Här beskrivs hur man skapar en webbtjänst på d-sektionens server.
 
 *TODO…*
 

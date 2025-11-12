@@ -2,6 +2,6 @@
 
 - [[Hem|Home]]
 - Sektionsrummen
-  - [[Sektionsrummet i HusETT]]  
+  - [[Sektionsrummet i HusETT]]
   - [[Bettan]]
 - [[Serverguiden]]

@@ -3,7 +3,7 @@
 ### [[Hem|Home]]
 
 ### [[Sektionsrummen]]  
-[[Sektionsrummet i HusETT]]  
-[[Bettan]]
+#### [[Sektionsrummet i HusETT]]  
+#### [[Bettan]]
 
 ### [[Serverguiden]]

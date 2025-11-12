@@ -1,9 +1,9 @@
-## D-sektionens GitHub-wiki
+### D-sektionens GitHub-wiki
 
-#### [[Hem|Home]]
+[[Hem|Home]]
 
-#### [[Sektionsrummen]]  
-[[Sektionsrummet i HusETT]]  
-[[Bettan]]
+[[Sektionsrummen]]  
+` ` [[Sektionsrummet i HusETT]]  
+` ` [[Bettan]]
 
-#### [[Serverguiden]]
+[[Serverguiden]]

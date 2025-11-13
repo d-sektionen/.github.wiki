@@ -2,9 +2,9 @@ Wikistandarden finns för att standardisera språket och användandet av Markdow
 
 ## Versionshistorik
 
-| Datum      | Version | Namn        | Beskrivning                         |
-| ---------- | ------- | ----------- | ----------------------------------- |
-| 2025-11-13 | 1.0.0   | Malte Klüft | Första versionen av Wikistandarden. |
+| Datum      | Version | Namn        | Beskrivning             |
+| ---------- | ------- | ----------- | ----------------------- |
+| 2025-11-13 | 1.0.0   | Malte Klüft | Första färdiga version. |
 
 ## Domän
 

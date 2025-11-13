@@ -5,10 +5,10 @@ på andra standarder.
 
 ## Versionshistorik
 
-| Datum      | Version | Namn        | Beskrivning                                      |
-| ---------- | ------- | ----------- | ------------------------------------------------ |
-| 2025-11-12 | 1.0.0   | Malte Klüft | Första draft av standard-standarden.             |
-| 2025-11-13 | 1.1.0   | Malte Klüft | Första färdiga versionen av standard-standarden. |
+| Datum      | Version | Namn        | Beskrivning             |
+| ---------- | ------- | ----------- | ----------------------- |
+| 2025-11-12 | 1.0.0   | Malte Klüft | Första draft.           |
+| 2025-11-13 | 1.1.0   | Malte Klüft | Första färdiga version. |
 
 ## Domän
 

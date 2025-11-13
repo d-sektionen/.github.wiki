@@ -6,4 +6,4 @@
   - [[Bettan]]
 - [[Serverguiden]]
 - Standarder
-  - [[Standard-standarden|Standard: Standard-standarden]]
+  - [[Standard-standarden|Standard:-Standard‐standarden]]

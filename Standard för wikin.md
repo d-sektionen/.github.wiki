@@ -161,6 +161,6 @@ _Katten ger tumme upp eftersom bilden har en passande undertext._
 
 Ifall bilden refereras i texten kan det även vara användbart att numrera bilden.
 
-<img src="https://static.wikia.nocookie.net/silly-cat/images/9/91/Eepeer_%28Endless_Eeps%29.png/revision/latest" width="200" height="auto">
+<img src="https://static.wikia.nocookie.net/silly-cat/images/9/91/Eepeer_%28Endless_Eeps%29.png/revision/latest" width="250" height="auto">
 
 _Figur 1: Katten är glad eftersom den har blivit numrerad._

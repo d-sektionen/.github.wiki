@@ -3,7 +3,7 @@ på andra våningen av HusETT, bakom A-huset, längst in till höger sett från 
 
 [Hitta till Sektionsrummet i HusETT](https://maps.app.goo.gl/Dn5DyQ6w5pPvr3UM9)
 
-## Låset
+# Låset
 
 Låset till Sektionsrummet i HusETT är ett Assa Ruko Sym (exakt vilken modell är oklart, gissningsvis
 [Låshus 565](https://www.assaabloy.com/se/sv/solutions/products/lashus-slutbleck/lashus/modul-och-smalprofil-classic-las-rot/enkla-regellas/lashus-565))

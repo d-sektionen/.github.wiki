@@ -8,7 +8,7 @@ Wikistandarden finns för att standardisera språket och användandet av Markdow
 
 ## Domän
 
-Wikistandarden gäller alla sidor på wikin utom [[Standard-standarden|Standard:-Standard-standarden]]
+Wikistandarden gäller alla sidor på wikin utom [[standarden för standarder|Standard för standarder]]
 och sig själv.
 
 ## Ordlista

@@ -106,6 +106,14 @@ numrerad lista är en underlista till en onumrerad lista måste den numrerade li
 -
 ```
 
+```
+1.
+2.
+  -          ❌️ Ej OK
+  -
+5.
+```
+
 ### Meningsindelning i punktlistor
 
 Punktlistors meningsindelning bör hanteras enligt punkt 3.9.5 i

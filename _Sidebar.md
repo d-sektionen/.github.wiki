@@ -5,3 +5,5 @@
   - [[Sektionsrummet i HusETT]]
   - [[Bettan]]
 - [[Serverguiden]]
+- Standarder
+  - [[Standard-standarden|Standard: Standard-standarden]]

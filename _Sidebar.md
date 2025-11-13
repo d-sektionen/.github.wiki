@@ -6,5 +6,5 @@
     - [[Bettan]]
 - [[Serverguiden]]
 - Standarder
-    - [[Standard-standarden|Standard:-Standard‐standarden]]
-    - [[Wikin|Standard:-Wikin]]
+    - [[Standard för standarder]]
+    - [[Standard för wikin]]

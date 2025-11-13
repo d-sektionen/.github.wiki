@@ -26,10 +26,10 @@ Standard-standarden gäller för alla Webbutskottets standarder på wikin.
 
 ### Rubrik
 
-En standards rubrik bör börja med prefixet "Standard:". I huvudsak handlar detta om att separarera
-dem från andra sidor på wikin och se till att alla standarder hamnar nära varandra i alfabetiska
-menyer, men även för att läsare snabbt ska kunna urskilja vilka sidor som räknas som en standard.
-Rubriken bör även tydligt och kortfattat signalera standardens domän.
+En standards rubrik bör börja med "Standard för" och sedan vad standarden gäller. I huvudsak handlar
+detta om att separarera dem från andra sidor på wikin och se till att alla standarder hamnar nära
+varandra i alfabetiska menyer, men även för att läsare snabbt ska kunna urskilja vilka sidor som
+räknas som en standard. Rubriken bör även tydligt och kortfattat signalera standardens domän.
 
 ### Introduktion
 

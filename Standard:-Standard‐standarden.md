@@ -61,8 +61,8 @@ Tabellen innehåller följande:
 
 ### Domän
 
-Efter versionshistoriken bör standardens domän definieras, under rubriken "Domän". En standards domän
-definierar var standarden börjar och slutar, samt eventuella undantag. Det är viktigt att
+Efter versionshistoriken bör standardens domän definieras, under rubriken "Domän". En standards
+domän definierar var standarden börjar och slutar, samt eventuella undantag. Det är viktigt att
 standardens domän är entydigt bestämd, alltså att det inte går att missuppfatta när en standard
 applicerar eller inte. Det kommer ofta uppstå situationer då det inte är tydligt om en standard
 gäller eller inte, eller då alla i utskottet upplever att en standard borde gälla, då kan domänen

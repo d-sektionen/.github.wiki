@@ -1,7 +1,9 @@
 {
   "languages": {
     "Markdown": {
-      "soft_wrap": "none"
+      "formatter": "prettier",
+      "soft_wrap": "none",
+      "format_on_save": "on"
     }
   }
 }

@@ -39,7 +39,9 @@ Markörer ska öka inkrementellt, utöver det ska inga siffror ignoreras.
 1.
 2.           ✅️ OK
 3.
+```
 
+```
 1.
 3.           ❌️ Ej OK
 4.
@@ -55,14 +57,18 @@ att blanda de två alternativen.
   4.
   5.
 6.
+```
 
+```
 1.
 2.
 3.          ✅️ OK
   1.
   2.
 4.
+```
 
+```
 1.
 2.
 3.          ❌️ Ej OK
@@ -82,13 +88,17 @@ numrerad lista är en underlista till en onumrerad lista måste den numrerade li
   -          ✅️ OK
   -
 3.
+```
 
+```
 -
 -
   1.         ✅️ OK
   2.
 -
+```
 
+```
 -
 -
   3.         ❌️ Ej OK

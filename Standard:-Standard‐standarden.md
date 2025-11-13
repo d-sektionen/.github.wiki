@@ -17,7 +17,7 @@ Standard-standarden gäller för alla Webbutskottets standarder på wikin.
 ## Ordlista
 
 - En **standard** definieras i det här dokumentet som en samling riktlinjer som bör följas för att
-  förenkla överlämning mellan olika åskullar av Webbutskottet. Standarder är inte hårda regler och
+  förenkla överlämning mellan olika årskullar av Webbutskottet. Standarder är inte hårda regler och
   inte alla projekt kommer följa dem till fullo, utan agerar istället som en målsättning för att
   alla nuvarande och framtida medlemmar i Webbutskottet ska ha samma vision för hur ett projekt bör
   utvecklas.
@@ -61,7 +61,7 @@ Tabellen innehåller följande:
 
 ### Domän
 
-Efter versionshitoriken bör standardens domän definieras, under rubriken "Domän". En standards domän
+Efter versionshistoriken bör standardens domän definieras, under rubriken "Domän". En standards domän
 definierar var standarden börjar och slutar, samt eventuella undantag. Det är viktigt att
 standardens domän är entydigt bestämd, alltså att det inte går att missuppfatta när en standard
 applicerar eller inte. Det kommer ofta uppstå situationer då det inte är tydligt om en standard
@@ -99,6 +99,6 @@ läsare kan förstå varför valet gjordes och hur de ska förhålla sig till de
 
 Det är lätt att tänka sig att ett standard-dokument är "objektivt" eller "vetenskapligt", men
 eftersom vi alla är människor är det superduperviktigt att aktivt vara medveten om språket som
-används i en standard, och se till att det är inklusivt och respektfullt inte bara mot
+används i en standard, och se till att det är inkluderande och respektfullt inte bara mot
 Webbutskottets nuvarande medlemmar utan även mot _alla framtida medlemmar_. Detta kan exempelvis
 innebära att använda könsneutrala ord och uttryck eller att undvika vissa formuleringar och ord.

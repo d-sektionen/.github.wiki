@@ -32,7 +32,7 @@ static filer, media filer eller configurations filer man vill spara utanför sin
 
 Det förutsätts slutligen att man exponerar sin webbtjänst över en port på ipn `0.0.0.0` som vi sedan
 pekar Nginx webbservern mot. Vilken port du ska använda får du av WebbU. Man kan få sina
-static/media filer mappade direct till Nginx men inte mer än så.
+static/media filer mappade direkt till Nginx men inte mer än så.
 
 ## Skapa webbtjänst
 
@@ -75,7 +75,7 @@ Här under kommer det att finnas förklaringar på ord som uppkommer i denna tex
 För att underlätta startandet och underhållandet av webbtjänster använder sektionen ett eget
 docker-registry som liknar Docker Hub. Har du byggt egna Docker-images är det praktiskt att ladda
 upp dem till sektionens registry och peka Portainer till den uppladdade imagen. Användandet av
-registryt är helt frivilligt eftersom Portainer ägen stödjer Docker Hub och tarballs för images.
+registryt är helt frivilligt eftersom Portainer även stödjer Docker Hub och tarballs för images.
 
 #### Inloggning till registret
 
@@ -94,7 +94,7 @@ ChatGPT ifall du behöver hjälp.
 #### Att bygga en image
 
 Innan en Docker-image kan laddas upp på registret måste den byggas med registret som mål. Det gör du
-lokalt genom att peka docker till en mapp där en Dockerfile-fil finns, samt en url till registryt.
+lokalt genom att peka Docker till en mapp där en Dockerfile-fil finns, samt en url till registryt.
 Undvik att inkludera hemligheter i bilden, använd istället en .env fil eller ignorera hemliga filer
 med en .dockerignore-fil.
 

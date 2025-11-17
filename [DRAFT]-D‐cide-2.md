@@ -1,0 +1,1 @@
+D-cide 2 lyftes under WebbUs kodstuga 17e november 2025 som en milestone inför vintermötet i februari. Planen är att i tydliga steg utveckla en kandidat som sedan kan byggas ut till nya medlemssidor och en ny backend. Av denna anledning utsattes en projektgrupp för att producera en tydlig roadmap och standarder inför projektet.

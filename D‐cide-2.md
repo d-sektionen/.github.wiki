@@ -14,3 +14,30 @@ Jag håller för det mesta med Malte om att en FastAPI backend skulle passa bra 
 Asyncpg verkar vara ett bra bibliotek för att interagera med postgres från Python men jag vet inte vad som skulle användas för migrations, kanske bara ett externt verktyg som är obundet till Python?
 
 Typescript har bättre typechecking än vad som går att åstakomma med hjälp av Python, men då så blir väl frågan om vi bara ska använda NextJS för fullstack?
+
+### Förslag Hugo 19/11
+
+Jag instämmer med föregående om att en ny backend för D-Cide - separerad från den befintliga - är gynnsam. Att börja med en ny backend för D-Cide ger en grund som kan expanderas till en komplett backend som motsvarar den vi har nu då det redan tvingar definition av funktioner för att nå exempelvis User för att fungera. **Jag anser att hela backenden tillslut bör vara skriven i samma tech stack.**
+
+Utöver följande anser jag att standards för linting, typning samt docstrings bör utvecklas. Hur dessa ska se ut har jag ingen direkt åsikt kring, sålänge dem finns. 
+
+#### Behåll Django. Varför?
+
+* Problemet med vår nuvarande backend ligger inte i Django. Det ligger i att för många av Djangos verktyg används inkonsekvent och med bristande förståelse för vad Django faktiskt gör åt oss. Backenden är i min mening en serie speciallösningar staplade på varandra som inte tar hänsyn till den roll verktygen är ämnade att ha om de används i ett projekt. Det här bidrar till mystik kring vad som faktiskt händer.
+
+    Ett exempel på detta är att vi använder Djangos routing modul, men sedan definierar flera egna routes själva. Routingmodulen skapar en specifik URL-struktur (kopplad till osynliga ViewSets) som följer en viss standard, medans vi sedan definierar efter en annan samt skriver egna Views. Utöver att detta skapar förvirring gällande användning av API så överkompliceras backenden, och tvingar alla som jobbar på den att lära sig Django på en alldeles för djup nivå.
+
+* Att introducera ny teknologi till våran tech stack anser jag vara negativt, då vi riskerar att ha så många olika teknologier att ingen kandidat till WebbU realistiskt sett kommer att ha tid att sätta sig in i allt hen behöver för att aktivt kunna bidra till projektet. **Om vi skiftar till ny tech och inte blir klara med migrering av hela backend i år har vi en dubbel tech stack för nästa års utvecklare att lära sig.**
+
+Mitt förslag är att vi skriver en ny backend, men behåller Django. Vi definierar en lista med **tillåtna** moduler: 
+
+*Ska vi använda routing (och därav ViewSets, Serializers och en viss URL-struktur) eller ska vi använda egendefinierade routes och vanliga Views (ger mer granulär kontroll men kräver mer skrivande och kodupprepning)? etc.*
+
+
+#### Dokumentdriven utveckling
+
+Innan utveckling påbörjas bör ett dokument med tillåtna teknologier samt moduler inom valda teknologier ritas upp av en grupp om minst två personer. Detta anser jag borde vara ett krav för **alla** nya projekt, eller tillägg på projekt (så som expansion av backend, nya sidor på frontend etc.).
+
+Att jobba på detta sätt gör att vi inte hamnar i en situation där vi har en produkt med total avsaknad av dokumentation eller en överkomplicerad tech-stack. Även om vi inte skulle behålla Django anser jag att ovan arbetssätt är relevant.
+
+

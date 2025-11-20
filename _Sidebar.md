@@ -8,3 +8,4 @@
 - Standarder
     - [[Standard för standarder]]
     - [[Standard för wikin]]
+    - [[Standard för README]]

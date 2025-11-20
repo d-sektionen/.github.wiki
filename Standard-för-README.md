@@ -26,7 +26,7 @@ Text som ska ersättas av användaren (du, läsaren) vid skrivning av en README 
 * När väldigt viktig information ska belysas görs detta genom att på en egen rad omgiven av en tom rad skriva `**Important: [INFORMATION]**`. Den här formateringen skall användas högst sparsamt.
 * När en kommentar ska skrivas, eller information ska belysas men inte betonas på samma sätt som i föregående punkt, skriv på en ny rad omgiven av en tom rad `**Note**: [Information]`.
 * Länkar ska vara klickbara och bör helst visa fullständig url: `[https://www.google.com](https://www.google.com)`
-* Kapitaliser inte "viktig" eller betonad text. Skriv den istället i fet- eller kursiv stil.
+* Kapitalisera inte "viktig" eller betonad text. Skriv den istället i fet- eller kursiv stil.
 * Sådant som kan anses ett diskret steg, eller längre kommandon ska inkapslas i ett kodblock. Använd sunt förnuft. Ibland är inline-kod enklare att läsa. Diskreta steg markeras dock enklast som kodblock. 
 
 Om flera kommandon ska köras på en gång, skriv dessa i samma kodblock på var sin rad separerade med semikolon.   
@@ -109,7 +109,7 @@ Följt av en godtycklig mängd numrerade rubriker med guidens huvudinnehåll i h
 
 **Note**: [Information]
 
-..där viktig information listas. Exempelvis förkunskapskrav, vanliga missförstånd som bör tas i åtanke under läsning av guiden, definitioner eller liknande information.
+...där viktig information listas. Exempelvis förkunskapskrav, vanliga missförstånd som bör tas i åtanke under läsning av guiden, definitioner eller liknande information.
 
 ### Technologies used in this project
 
@@ -127,7 +127,7 @@ Listan ska följa formatet:
 
 ### Additional resources 
 
-**Additional resources** börjar med texten `You can learn more about the technologies used in this project at:` är en punktlista med länkar till relevant dokumentation. Det är ibland rimligt att förklara vad länkarna leder till, hur man bäst läser eller använder resusrerna mm. 
+**Additional resources** börjar med texten `You can learn more about the technologies used in this project at:` är en punktlista med länkar till relevant dokumentation. Det är ibland rimligt att förklara vad länkarna leder till, hur man bäst läser eller använder resurserna mm. 
 
 Efter denna punktlista kan relevanta verktyg listas på det vis som bäst passar projektet.
 
@@ -151,6 +151,6 @@ Se till att testa att stegen i din README fungerar mer än en gång. Det är int
 
 ## Använd sunt förnuft 
 
-Det här är som alla andra standards inte ett absolut regelverk, däremot ökar läsbarheten om alla projekt har en README som är formaterad på samma sätt. **En slarvigt skriven README skapar otaliga timmar av ödslad tid**, och då WebbU drivs av volontärer med begränsad tid är detta våran absolut viktigaste resurs.
+Det här är som alla andra standards inte ett absolut regelverk, däremot ökar läsbarheten om alla projekt har en README som är formaterad på samma sätt. **En slarvigt skriven README skapar otaliga timmar av ödslad tid**, och då WebbU drivs av volontärer med begränsad tid är detta vår absolut viktigaste resurs.
 
 En README skrivs väldigt sällan. Det är inget som skrivs varje dag. Ta dig tiden att göra så gott du kan.

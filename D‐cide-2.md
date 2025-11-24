@@ -5,7 +5,7 @@ D-cide 2 lyftes under WebbUs kodstuga 17e november 2025 som en milestone inför 
 Frontenden bör fortsatt vara en SPA då den involverar stora mängder dynamisk data som ej bör cacheas av frontenden. I praktiken behövs inget framework men NextJS borde användas för att hålla samma standard som [[new.d-sektionen.se]]. TypeScript bör användas. ESLint och Prettier bör användas med tydliga GitHub-workflows för att påtvinga linting och formatting. PostCSS-moduler räcker till styling, men ett stilspråk bör tas fram i formen av CSS-variabler. SWR är bra för att synkronisera data, men bör användas främst genom wrapper-hooks. Docker-compose bör användas som dev-miljö så att det räcker med `docker compose up` för att få igång en lokal miljö med rimliga defaults.
 
 ### Förslag Otto 24/11
-Använda pnpm eller bun för snabbare package management :rocket: :zap:  
+Använda pnpm eller bun för snabbare package management
 
 ## Backend
 ### Förslag Malte 17/11

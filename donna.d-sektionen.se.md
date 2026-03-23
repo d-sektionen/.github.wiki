@@ -17,8 +17,8 @@ genomgång av de olika koncepten.
 
 ### Page
 
-Page beskriver en undersida på webbsidan. Endast sidor i första nivån (donna.d-sektionen.se/<slug>)
-stöds i nuläget.
+Page beskriver en undersida på webbsidan. Endast sidor i första nivån
+(`donna.d-sektionen.se/<slug>`) stöds i nuläget.
 
 **Fält:**
 

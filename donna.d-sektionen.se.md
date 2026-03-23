@@ -23,7 +23,7 @@ Page beskriver en undersida på webbsidan. Endast sidor i första nivån
 **Fält:**
 
 - **title:** Sidans rubrik, visas i webbläsarens tabb-lista.
-- **slug:** Sidans slug (namn) i addressfältet, tillåtna tecken är alfabetiska versaler a-z, siffor
+- **slug:** Sidans slug (namn) i addressfältet, tillåtna tecken är alfabetiska gemener a-z, siffor
   0-9 samt bindestreck. Undvik specialkaraktärer och understreck. Lämnas detta fält tomt anses
   undersidan vara webbsidans startsida.
 - **blocks:** Dynamiskt fält som tillåter en mängd block-komponenter. Ansvarar för det huvudsakliga

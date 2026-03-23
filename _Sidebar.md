@@ -11,3 +11,5 @@
   - [[Standard för standarder]]
   - [[Standard för wikin]]
   - [[Standard för README]]
+- Teknologier
+  - [[Strapi]]

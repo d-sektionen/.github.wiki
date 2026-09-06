@@ -129,7 +129,7 @@ varje utskott har en egen användare på servern. SSH-tunneln öppnar upp tillg�
 gränssnitt på [http://127.0.0.1:9000](http://127.0.0.1:9000).
 
 ```sh
-ssh -L 9000:127.0.0.1:9000 -N -f <utskott>@ssh.new.d-sektionen.se
+ssh -4 -L 9000:127.0.0.1:9000 -N -f <utskott>@ssh.new.d-sektionen.se
 ```
 
 Ifall ett annat program på din dator använder port 9000 kan det bli en port-konflikt; i det fallet

@@ -11,3 +11,5 @@ Organisationen håller även följande kodbaser som inte tillhandahålls av Webb
 - D-Group (donna.d-sektionen.se): [Live](https://d-group.se/), [Repository](https://github.com/d-sektionen/d-group.se).
 - DÖMD (domd.nu): [Live](https://domd.nu/), [Repository](https://github.com/d-sektionen/domd.nu).
 - D-Lan (d-lan.se): [Live](https://d-lan.se/), [Repository](https://github.com/d-sektionen/d-lan.se).
+
+Du hittar även nyttig information om sektionens resurser och annat, som exempelvis [[Serverguiden]].

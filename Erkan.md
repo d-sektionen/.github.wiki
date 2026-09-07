@@ -8,4 +8,4 @@ Erkan ligger mitt emot Baljan, längst in i hörnet.
 
 ## Låset
 
-I nuläget använder Erkan samma låssystem som Sektionsrummet i HusETT. Mer information om låssystemet hittar du i [[RumETT]].
+I nuläget använder Erkan samma låssystem som Sektionsrummet i HusETT. Mer information om låssystemet hittar du i [[RumETTs wikisida|RumETT]].

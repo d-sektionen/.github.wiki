@@ -1,5 +1,3 @@
-# D-Sektionens wiki
-
 Välkommen till D-sektionens wiki! Här hittar du information om de projekten som WebbU tillhandahåller på sektionens Github-organisation. Dessa är följande:
 
 - Frontend för medlemssidan (medlem.d-sektionen.se): [Live](https://medlem.d-sektionen.se), [Repository](https://github.com/d-sektionen/medlem), [Wiki](https://github.com/d-sektionen/.github-private/wiki/medlem.d-sektionen.se).

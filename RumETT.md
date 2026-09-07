@@ -1,7 +1,9 @@
-Sektionsrummet i HusETT (tidigare kallat Config) är ett av D-sektionens sektionsrum. Rummet ligger
+<img width="400" alt="Loggan för RumETT" src="https://github.com/user-attachments/assets/d0f52004-fb88-470b-8f06-f196929ec2aa" />
+
+RumETT, sektionsrummet i HusETT (tidigare kallat Config), är ett av D-sektionens sektionsrum. Rummet ligger
 på andra våningen av HusETT, bakom A-huset, längst in till höger sett från trappan.
 
-[Hitta till Sektionsrummet i HusETT](https://maps.app.goo.gl/Dn5DyQ6w5pPvr3UM9)
+[Hitta till RumETT](https://maps.app.goo.gl/Dn5DyQ6w5pPvr3UM9)
 
 # Låset
 

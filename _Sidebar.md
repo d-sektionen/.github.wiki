@@ -3,7 +3,7 @@
 - [[Hem|Home]]
 - Sektionsrummen
   - [[RumETT]]
-  - [[Bettan]]
+  - [[Erkan]]
 - [[Serverguiden]]
 - Tjänster
   - [[medlem.d-sektionen.se]]

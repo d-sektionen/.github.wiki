@@ -132,6 +132,15 @@ gränssnitt på [http://127.0.0.1:9000](http://127.0.0.1:9000).
 ssh -4 -L 9000:127.0.0.1:9000 -N -f <utskott>@ssh.new.d-sektionen.se
 ```
 
+#### Tabell för vad <utskott> ska ersättas med
+
+| <utskott> | Username    |
+|-----------|-------------|
+| WebbU     | webbu-admin |
+| STABEN    | staben      |
+| D-LAN     | dlan        |
+| Donna     | donna       |
+
 Ifall ett annat program på din dator använder port 9000 kan det bli en port-konflikt; i det fallet
 bör du avsluta det andra programmet eller byta till en annan port, t.ex `3000:127.0.0.1:9000`.
 Ändrar du porten till SSH-tunneln måste du även öppna webbgränssnittet med den nya porten.

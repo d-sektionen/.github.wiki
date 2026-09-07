@@ -6,6 +6,7 @@
   - [[Bettan]]
 - [[Serverguiden]]
 - Tjänster
+  - [[medlem.d-sektionen.se]]
   - [[donna.d-sektionen.se]]
 - Standarder
   - [[Standard för standarder]]

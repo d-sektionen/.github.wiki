@@ -1,4 +1,4 @@
-Medlemssidan har tjänster tillgängliga för alla D-sektionens medlemmar. Dessa tjänster är följande:
+Medlemssidan tillhandahåller tjänster för alla D-sektionens medlemmar:
 
 - Röstningssytemet D-cide för sektionens stormöten.
 - Låshantering för sektionsrummen (se [[Wiki-sidan RumETT|RumETT]]).

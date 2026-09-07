@@ -132,7 +132,7 @@ gränssnitt på [http://127.0.0.1:9000](http://127.0.0.1:9000).
 ssh -4 -L 9000:127.0.0.1:9000 -N -f <username>@ssh.new.d-sektionen.se
 ```
 
-#### Tabell för vad <username> ska ersättas med
+#### Tabell för vad `<username>` ska ersättas med
 
 | Utskott | `<username>` |
 |---------|--------------|

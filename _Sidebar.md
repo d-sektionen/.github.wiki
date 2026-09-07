@@ -2,7 +2,7 @@
 
 - [[Hem|Home]]
 - Sektionsrummen
-  - [[Sektionsrummet i HusETT]]
+  - [[RumETT]]
   - [[Bettan]]
 - [[Serverguiden]]
 - Tjänster

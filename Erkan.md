@@ -1,6 +1,6 @@
-<img width="400" alt="Erkans logga" src="https://github.com/user-attachments/assets/2753cd94-c0d9-433e-ab7f-b9497b752492" />
+<img width="300" alt="Erkans logga" src="https://github.com/user-attachments/assets/2753cd94-c0d9-433e-ab7f-b9497b752492" />
 
-Ericsson är ett av D-sektionens sektionsrum. Rummet hette ursprungligen Nettan men bytte namn efter att Netlight slutade sponsra sektionsrummet, varpå rummet döptes om till Bettan. Sedan sent 2025 är det Ericsson som sponsrar rummet. 
+Erkan är ett av D-sektionens sektionsrum. Rummet hette ursprungligen Nettan men bytte namn efter att Netlight slutade sponsra sektionsrummet, varpå rummet döptes om till Bettan. Sedan sent 2025 är det Ericsson som sponsrar rummet. 
 
 Erkan ligger mitt emot Baljan, längst in i hörnet.
 

@@ -38,8 +38,7 @@ npm run dev
 ### Struktur
 
 Projektet är baserat på full-stack ramverket Gatsby.js, men få av dess funktioner används fullt ut.
-Fastän det inte är strikt förbjudet används exempelvis inte Gatsbys GraphQL funktioner i nuläget.
-Den främsta Gatsby-konfigurationen ligger i `./src/config.js`.
+Till exempel används inte i nuläget Gatsbys GraphQL-funktioner. Den främsta Gatsby-konfigurationen ligger i `./src/config.js`.
 
 Datahämtning görs via vanliga API anrop, där mestadels går till [[backend-tjänsten|backend.d sektionen.se]].
 I `./src/components/request` finns det hjälpmetoder runt biblioteket [Axios](https://github.com/axios/axios) för att göra dessa anrop på ett smidigt sätt.

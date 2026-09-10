@@ -17,7 +17,7 @@ python3 --version
 
 ## Snabbstart
 
-> [!INFO]
+> [!NOTE]
 > Fastän det är möjligt att köra utvecklingsservern utan Docker rekommenderas det inte. Om du skulle behöva gå runt Dokcer finns det instruktioner längre ner i den här artikeln.
 
 ### Miljövariabler
@@ -59,7 +59,7 @@ Projektet använder Docker Compose för att spinna upp databasen och själva Dja
 docker compose up
 ```
 
-> [!INFO]
+> [!TIP]
 > Ifall du använder MacOS, kolla in <https://stackoverflow.com/a/53310545/9966843>
 
 Servern ska nu köras på <http://127.0.0.1:8000>. Om du navigerar till URL:en ska den kasta en 404-error och visa en lista på tillgängliga API-rutter om allt fungerar som det ska. Om detta inte händer har någonting gått snett.

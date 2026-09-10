@@ -2,6 +2,12 @@ Backendprojektet hanterar D-sektionens data och erbjuder en API för de andra pr
 
 Projektet är byggt med Python och ramverket [Django](https://www.djangoproject.com/). I en utvecklingsmiljö används en lokal SQLite-databas medan i produktion används en Postgres-databas.
 
+# Versionshistorik
+
+| Datum      | Version | Namn        | Beskrivning             |
+| ---------- | ------- | ----------- | ----------------------- |
+| 2026-09-10 | 1.0.0   | Bo Rodin    | Första färdiga version. |
+
 # Utveckling
 
 ## Förutsättningar

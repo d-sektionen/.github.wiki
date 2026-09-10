@@ -1,6 +1,8 @@
-Hackathon-sida används under WebbUs årliga Hackathon-evenemang som oftast äger rum tidigt på året.
+Hackathon-sidan används under WebbUs årliga Hackathon-evenemang.
 
-Den visar information om evenemangets olika faser, tillåter deltagare att rösta fram ett tema, skapa projekt, som sedan kan röstas på i slutet av evenemanget.
+Hackathonet äger oftast rum tidigt på vårterminen. där webbinstresserade studenter bildar grupper och under en helg utvecklar nytänkande hemsidor och appar.
+
+Hemsidan visar information om evenemangets olika faser, tillåter deltagare att rösta fram ett tema, skapa projekt, som sedan kan röstas på i slutet av evenemanget.
 
 ## Versionshistorik
 

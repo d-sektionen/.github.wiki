@@ -1,6 +1,6 @@
 Hackathon-sidan används under WebbUs årliga Hackathon-evenemang.
 
-Hackathonet äger oftast rum tidigt på vårterminen. där webbinstresserade studenter bildar grupper och under en helg utvecklar nytänkande hemsidor och appar.
+Hackathonet äger oftast rum tidigt på vårterminen och pågår under en helg. WebbU bjuder in webbinstresserade studenter som får bilda grupper och under helgen utveckla nytänkande hemsidor och appar.
 
 Hemsidan visar information om evenemangets olika faser, tillåter deltagare att rösta fram ett tema, skapa projekt, som sedan kan röstas på i slutet av evenemanget.
 

@@ -176,7 +176,7 @@ python manage.py runserver
 
 Tidigare i guiden finns kommandon som börjar med `docker compose exec`. När du ska hantera migrationer och liknande i en miljö utan Docker ska du givetvis inte köra kommandon på det sättet, utan kör istället `python` direkt.
 
-# Extraresurser
+# Fler resurser
 
 För att lära dig mer om teknologierna som används i projektet kan du ta del av följande länkar:
 

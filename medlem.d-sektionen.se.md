@@ -62,12 +62,12 @@ Layout-komponenten som wrappar samtliga sidor är definerad i `src/components/la
 
 #### Styling
 
-Projektet använder CSS biblioteket [Sass](https://sass-lang.com/) för att styla samtliga komponenter via css moduler.
+Projektet använder CSS biblioteket [Sass](https://sass-lang.com/) för att styla samtliga komponenter via CSS moduler.
 Dessa är definierade i katalogen `src/scss`.
 
 ### Distribuering
 
-Hemsidan är byggd till en statisk webapp och hostad genom Github Pages.
+Hemsidan är byggd som en statisk webapp (alltså en enkel samling av HTML, CSS och JS filer) och hostad genom Github Pages.
 
 Kör `npm run deploy` för att bygga och ladda upp projektet till Github Pages.
 

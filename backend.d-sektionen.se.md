@@ -17,17 +17,17 @@ python3 --version
 
 ## Snabbstart
 
-> [!NOTE]
-> While it is possible to run the development server without using Docker, this is not advised. Further down are instructions on how to set it up locally without docker.
+> [!INFO]
+> Fastän det är möjligt att köra utvecklingsservern utan Docker rekommenderas det inte. Om du skulle behöva gå runt Dokcer finns det instruktioner längre ner i den här artikeln.
 
 ### Miljövariabler
 
 Sakta i backarna! Några miljövariabler krävs innan du kan starta projektet:
 
-Döp om/kopiera `.env.sample` till `.env`:
+Döp om eller kopiera `.env.sample` till `.env`:
 
 ```sh
-mv .env.sample .env
+cp .env.sample .env
 ```
 
 ..och öppna den nya filen i en texteditor.
@@ -59,7 +59,7 @@ Projektet använder Docker Compose för att spinna upp databasen och själva Dja
 docker compose up
 ```
 
-> [!TIP]
+> [!INFO]
 > Ifall du använder MacOS, kolla in <https://stackoverflow.com/a/53310545/9966843>
 
 Servern ska nu köras på <http://127.0.0.1:8000>. Om du navigerar till URL:en ska den kasta en 404-error och visa en lista på tillgängliga API-rutter om allt fungerar som det ska. Om detta inte händer har någonting gått snett.
@@ -124,11 +124,13 @@ docker compose exec backend python manage.py createsuperuser
 
 Django kommer fråga dig om diverse uppgifter. Samtliga fält kan lämnas blanka förutom ditt lösenord. Om inget användarnamn sätts det automatiskt sättas till "root".
 
-## Setting up a local development environment (Without docker)
+## Lokal utvecklingsmiljö utan Docker
 
-### Setup and activate the virtual environment
+Om du mot all förmödan inte kan/vill köra Docker går det att sätta upp en miljö lokalt.
 
-#### Linux/Mac
+### Skapa och aktivera virtuella Python-miljön
+
+#### Linux/MacOS
 
 ```sh
 python3 -m venv .venv
@@ -137,46 +139,46 @@ source .venv/bin/activate
 
 #### Windows
 
-Open Powershell as Administer. This only needs to be run once per computer.
+Öppna Powershell som administratör. Följande kommando behöver bara köras en gång per maskin:
 
-```
+```ps1
 set-executionpolicy remotesigned
 ```
 
-In repository root folder
+Kör sedan:
 
-```
+```ps1
 python -m venv .venv
 .venv/Scripts/activate
 ```
 
-**Note: All the following commands assume that you have activated the
-virtual environment using `source .venv/bin/activate` in your terminal.**
+### Installera dependencies
 
-Then install the needed Python dependencies:
+Installera sedan dependencies för projektet:
 
 ```sh
 pip install -r requirements.development.txt
 ```
 
-**Optional but recommended:** Install pre-commit hooks using (linting, formatting, etc):
+Ett valfritt men rekommenderat steg är att sätta upp pre-commit hooks. Dessa körs innan varje git commit och säkerställer att du alltid checkar in kod som är formatterad:
 
-```
+```sh
 pre-commit install
 ```
 
-## Starting the server
+### Starta servern
 
-Once all the setup is completed, you can run the server with the following command.
-```
+Starta till sist servern med det följande kommandot:
+
+```sh
 python manage.py runserver
 ```
 
-For the frontend, see <https://github.com/d-sektionen/medlem>.
+Tidigare i guiden finns kommandon som börjar med `docker compose exec`. När du ska hantera migrationer och liknande i en miljö utan Docker ska du givetvis inte köra kommandon på det sättet, utan kör istället `python` direkt.
 
-# Additional resources
+# Extraresurser
 
-You can learn more about the technologies used in this project at: 
+För att lära dig mer om teknologierna som används i projektet kan du ta del av följande länkar:
 
 * [docs.djangoproject.com](https://docs.djangoproject.com)
 * [www.django-rest-framework.org](https://www.django-rest-framework.org)

@@ -7,6 +7,7 @@ _WebbUs serverguide—Hur använder man server för webbprojekt?_
 | 2024-06-23 | 1.0     | William Minidis, Andreas Blomqvist, Olle Mineur | Första versionen. Lagt in basic om Docker, Portainer och att driftsätta.                                 |
 | 2024-09-30 | 1.1     | William Minidis                                 | Uppdaterade förutsättningar kapitlet.                                                                    |
 | 2025-11-10 | 1.2     | Malte Klüft                                     | Flyttade informationen till nya wikit. Fixade en del formatering och uppdaterade information om verktyg. |
+| 2025-09-07 | 1.2.1   | Otto Roming                                     | Förbättrade infon om hur man sshar |
 
 ## Bakgrundsinfo
 

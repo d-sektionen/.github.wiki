@@ -24,7 +24,7 @@ python3 --version
 ## Snabbstart
 
 > [!NOTE]
-> Fastän det är möjligt att köra utvecklingsservern utan Docker rekommenderas det inte. Om du skulle behöva gå runt Dokcer finns det instruktioner längre ner i den här artikeln.
+> Det rekommenderade sättet att köra projektet är genom Docker. Om du dock av någon anledning skulle behöva gå runt Docker finns det instruktioner längre ner i den här artikeln.
 
 ### Miljövariabler
 

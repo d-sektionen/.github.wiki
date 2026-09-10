@@ -8,7 +8,7 @@ Medlemssidan tillhandahåller tjänster för alla D-sektionens medlemmar:
 
 Sidan är byggd med [Gatsby](https://www.gatsbyjs.org/), [React](https://react.dev/) och [Sass](https://sass-lang.com/). Bekanta dig gärna med dessa verktyg innan du börjar arbeta på hemsidan.
 
-# Versionshistorik
+## Versionshistorik
 
 | Datum      | Version | Namn        | Beskrivning             |
 | ---------- | ------- | ----------- | ----------------------- |

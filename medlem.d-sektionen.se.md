@@ -23,8 +23,7 @@ hemsidan.
 
 Den enda programvaran som krävs är [NodeJS](https://nodejs.org/en), version 20 eller nyare.
 
-> [!TIP] 
-> Du kan med fördel använda [nvm](https://github.com/nvm-sh/nvm) för att hantera flera
+> [!TIP] Du kan med fördel använda [nvm](https://github.com/nvm-sh/nvm) för att hantera flera
 > versioner av Node samtidigt. För att kolla din nuvarande version, kör `node -v`.
 
 ## Snabbstart
@@ -81,7 +80,7 @@ Layout-komponenten som wrappar samtliga sidor är definerad i `src/components/la
 Projektet använder CSS biblioteket [Sass](https://sass-lang.com/) för att styla samtliga komponenter
 via CSS moduler. Dessa är definierade i katalogen `src/scss`.
 
-## Distribuering
+# Distribuering
 
 Hemsidan är byggd som en statisk webapp (alltså en enkel samling av HTML, CSS och JS filer) och
 hostad genom Github Pages.

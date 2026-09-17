@@ -23,7 +23,8 @@ hemsidan.
 
 Den enda programvaran som krävs är [NodeJS](https://nodejs.org/en), version 20 eller nyare.
 
-> [!TIP] Du kan med fördel använda [nvm](https://github.com/nvm-sh/nvm) för att hantera flera
+> [!TIP] 
+> Du kan med fördel använda [nvm](https://github.com/nvm-sh/nvm) för att hantera flera
 > versioner av Node samtidigt. För att kolla din nuvarande version, kör `node -v`.
 
 ## Snabbstart

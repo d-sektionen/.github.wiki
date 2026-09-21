@@ -1,14 +1,5 @@
 _WebbUs serverguide—Hur använder man server för webbprojekt?_
 
-## Versionshistorik
-
-| Datum      | Version | Namn                                            | Kommentar                                                                                                |
-| ---------- | ------- | ----------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| 2024-06-23 | 1.0     | William Minidis, Andreas Blomqvist, Olle Mineur | Första versionen. Lagt in basic om Docker, Portainer och att driftsätta.                                 |
-| 2024-09-30 | 1.1     | William Minidis                                 | Uppdaterade förutsättningar kapitlet.                                                                    |
-| 2025-11-10 | 1.2     | Malte Klüft                                     | Flyttade informationen till nya wikit. Fixade en del formatering och uppdaterade information om verktyg. |
-| 2025-09-07 | 1.2.1   | Otto Roming                                     | Förbättrade infon om hur man sshar |
-
 ## Bakgrundsinfo
 
 Det här dokumentet är en guide till hur man använder D-sektionens server för att sätta upp och
@@ -136,7 +127,7 @@ ssh -4 -L 9000:127.0.0.1:9000 -N -f <username>@ssh.new.d-sektionen.se
 #### Tabell för vad `<username>` ska ersättas med
 
 | Utskott | `<username>` |
-|---------|--------------|
+| ------- | ------------ |
 | WebbU   | webbu-admin  |
 | STABEN  | staben       |
 | D-LAN   | dlan         |

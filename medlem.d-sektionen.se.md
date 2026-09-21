@@ -10,13 +10,6 @@ Sidan är byggd med [React](https://react.dev/), [Vite](https://vite.dev) och
 [Sass](https://sass-lang.com/). Bekanta dig gärna med dessa verktyg innan du börjar arbeta på
 hemsidan.
 
-## Versionshistorik
-
-| Datum      | Version | Namn     | Beskrivning             |
-| ---------- | ------- | -------- | ----------------------- |
-| 2026-09-10 | 1.0.0   | Bo Rodin | Första färdiga version. |
-| 2026-09-17 | 2.0.0   | Bo Rodin | Uppdatera för Vite.     |
-
 # Utveckling
 
 ## Förutsättningar

@@ -4,13 +4,6 @@ att interagera med, främst [[medlemstjänsten|medlem.d-sektionen.se]].
 Projektet är byggt med Python och ramverket [Django](https://www.djangoproject.com/). I en
 utvecklingsmiljö används en lokal SQLite-databas medan i produktion används en Postgres-databas.
 
-## Versionshistorik
-
-| Datum      | Version | Namn     | Beskrivning                               |
-| ---------- | ------- | -------- | ----------------------------------------- |
-| 2026-09-10 | 1.0.0   | Bo Rodin | Första färdiga version.                   |
-| 2026-09-17 | 1.1.0   | Bo Rodin | Lägg till information om bokingssystemet. |
-
 # Utveckling
 
 ## Förutsättningar

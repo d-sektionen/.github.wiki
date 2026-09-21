@@ -1,11 +1,5 @@
 Wikistandarden finns för att standardisera språket och användandet av Markdown i wikin.
 
-## Versionshistorik
-
-| Datum      | Version | Namn        | Beskrivning             |
-| ---------- | ------- | ----------- | ----------------------- |
-| 2025-11-13 | 1.0.0   | Malte Klüft | Första färdiga version. |
-
 ## Domän
 
 Wikistandarden gäller alla sidor på wikin utom [[standarden för standarder|Standard för standarder]]

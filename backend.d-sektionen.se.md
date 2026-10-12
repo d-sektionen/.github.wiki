@@ -271,7 +271,7 @@ Bokningen kräver manuell bekräftelse om någon av de följande villkoren är u
 - Bokningen är en begränsad bokningsperiod.
 - Poolen har `always_requires_confirmation` satt till `true`.
 - Bokningen är längre än poolens `auto_confirm_max_booking_hours`.
-- Bokningen överlappar med en bokningsbekräftad period.
+- Bokningen överlappar med en begränsad bokningsperiod.
 
 # Fler resurser
 

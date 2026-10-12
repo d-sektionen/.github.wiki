@@ -15,13 +15,13 @@ följande:
 python3 --version
 ```
 
-> [!NOTE] Wikin och projektet i allmänt tar för givet en viss bekantskap med Python och Django samt
+> ![NOTE] Wikin och projektet i allmänt tar för givet en viss bekantskap med Python och Django samt
 > Django REST-framework. Det kan vara en bra idé att bekanta sig med dessa teknologier innan du
 > dyker in i kodbasen. Användbara länkar finns i botten av denna artikel.
 
 ## Snabbstart
 
-> [!NOTE] Det rekommenderade sättet att köra projektet är genom Docker. Om du dock av någon
+> ![NOTE] Det rekommenderade sättet att köra projektet är genom Docker. Om du dock av någon
 > anledning skulle behöva gå runt Docker finns det instruktioner längre ner i den här artikeln.
 
 ### Miljövariabler

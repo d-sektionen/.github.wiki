@@ -80,8 +80,6 @@ docker login https://registry.d-sektionen.se
 ```
 
 Ifall docker varnar om ett okrypterat lösenord rekommenderar vi starkt att lösa det problemet.
-Lösningen beror på plattform och behandlas därför inte i guiden, det går att fråga DeepSeek eller
-ChatGPT ifall du behöver hjälp.
 
 #### Att bygga en image
 

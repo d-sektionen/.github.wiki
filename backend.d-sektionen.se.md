@@ -15,13 +15,15 @@ följande:
 python3 --version
 ```
 
-> [!NOTE] Wikin och projektet i allmänt tar för givet en viss bekantskap med Python och Django samt
+> [!NOTE]
+> Wikin och projektet i allmänt tar för givet en viss bekantskap med Python och Django samt
 > Django REST-framework. Det kan vara en bra idé att bekanta sig med dessa teknologier innan du
 > dyker in i kodbasen. Användbara länkar finns i botten av denna artikel.
 
 ## Snabbstart
 
-> [!NOTE] Det rekommenderade sättet att köra projektet är genom Docker. Om du dock av någon
+> [!NOTE]
+> Det rekommenderade sättet att köra projektet är genom Docker. Om du dock av någon
 > anledning skulle behöva gå runt Docker finns det instruktioner längre ner i den här artikeln.
 
 ### Miljövariabler
@@ -44,8 +46,7 @@ CLIENT_SECRET=
 LIU_TENANT_ID=
 ```
 
-Dessa värden skapas av LiU och ska inte läckas. Du får tillgång till dem från din Webmaster eller
-någon annan i WebbU.
+Dessa värden skapas av LiU och ska inte läckas. Du får tillgång till dem via [Vaultwarden](vault.webbu.se.md).
 
 För att enkelt kunna logga in på adminpanelen senare är det dessutom en bra idé att sätta
 `SUPERUSER_USERNAME` och `SUPERUSER_EMAIL` innan du startar servern första gången.

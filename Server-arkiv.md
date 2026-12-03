@@ -4,8 +4,8 @@ Arkivet togs 2026-12-03
 
 ## Vad som arkiveras
 
-- srv katalogen från gamla servern
-- etc katalogen från gamla servern
+- `/srv` katalogen från gamla servern
+- `/etc` katalogen från gamla servern
 
 - arkiv av gamla lithanian PDFer‡
 - fotoalbumet

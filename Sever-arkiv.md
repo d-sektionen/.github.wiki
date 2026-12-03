@@ -7,10 +7,10 @@ Arkivet togs 2026-12-03
 - srv katalogen från gamla servern
 - etc katalogen från gamla servern
 
-- arkiv av gamla lithanian PDFer[^1]
+- arkiv av gamla lithanian PDFer‡
 - fotoalbumet
 - gamla versioner av diverse sektionsdokument
-- kursutväderingar från UtbU[^1]
-- gammalt innehåll från Donna[^1]
+- kursutväderingar från UtbU‡
+- gammalt innehåll från Donna‡
 
-[^1] har delats med respektive utskott under december 2026
+‡## : har delats med respektive utskott under december 2026

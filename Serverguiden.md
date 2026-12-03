@@ -207,4 +207,4 @@ _En containers informationssida._
 
 Mapparna `/etc`, `/home` och `/srv` säkerhetskopieras automatiskt varje dag till Lysators server forstor. Säkerhetskopieringen hanteras med Restic, som använder inkrementella backuper. Det innebär att man kan återställa filer och mappar till tidigare versioner från olika datum.
 
-WebbU ansvarar även för att upprätthålla en offlinekopia av Restic-arkivet. Denna lagras på ett USB-minne som förvaras i B23. Som rutin uppdateras offlinekopian en gång i månaden. Backupen är krypteras med kvantsäker kryptografi både på forstor och usb minnet.
+WebbU ansvarar även för att upprätthålla en offlinekopia av Restic-arkivet. Denna lagras på ett USB-minne som förvaras i B23. Som rutin uppdateras offlinekopian en gång i månaden. Backupen är krypteras med kvantsäker kryptografi (AES-256 och Poly1305) både på forstor och USB minnet.

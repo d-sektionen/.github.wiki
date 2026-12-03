@@ -14,3 +14,7 @@ Arkivet togs 2026-12-03
 - gammalt innehåll från Donna‡
 
 ‡: har delats med respektive utskott under december 2026
+
+## Slask
+
+Det finns också lite slask som arkiveras på `/mnt/backup/slask` det kopieras inte till USB minnet och finns endast på forstor.

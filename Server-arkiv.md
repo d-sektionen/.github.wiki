@@ -9,7 +9,7 @@ Arkivet togs 2026-12-03
 
 - arkiv av gamla lithanian PDFer‡
 - fotoalbumet
-- gamla versioner av diverse sektionsdokument
+- gamla versioner av diverse sektionsdokument‡
 - kursutväderingar från UtbU‡
 - gammalt innehåll från Donna‡
 

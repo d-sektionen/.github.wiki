@@ -202,3 +202,9 @@ Om något har gått fel kan det vara användbart att läsa containerns loggar ge
 <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/63c0c25f-214a-445e-b41d-50dbeb6b1ad8" />
 
 _En containers informationssida._
+
+## Backuper 
+
+Mapparna `/etc`, `/home` och `/srv` säkerhetskopieras automatiskt varje dag till Lysators server forstor. Säkerhetskopieringen hanteras med Restic, som använder inkrementella backuper. Det innebär att man kan återställa filer och mappar till tidigare versioner från olika datum.
+
+WebbU ansvarar även för att upprätthålla en offlinekopia av Restic-arkivet. Denna lagras på ett USB-minne som förvaras i B23. Som rutin uppdateras offlinekopian en gång i månaden. 

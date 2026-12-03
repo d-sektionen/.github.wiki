@@ -1,4 +1,4 @@
-På servern i katalogen `/home/webbu-admin/arkiv` så finns det vissa saker arkiverade från gamla servern.
+På servern i katalogen `/home/webbu-admin/arkiv` så finns typ allt från gamla servern arkiverat.
 
 Arkivet togs 2026-12-03
 
